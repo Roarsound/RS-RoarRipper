@@ -3,7 +3,7 @@
 ; ============================================================================
 
 #define MyAppName      "RS Roar Ripper"
-#define MyAppVersion   "1.5.0"
+#define MyAppVersion   "1.5.2"
 #define MyAppPublisher "Roar Sound"
 #define MyAppURL       "https://github.com/chillermanu-sudo/RS-RoarRipper"
 #define MyAppExeName   "RoarRipper.exe"

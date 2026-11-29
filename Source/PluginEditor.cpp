@@ -1932,7 +1932,7 @@ void BugReportOverlay::doSend()
     const juce::String subject = juce::String("Bugreport fuer RS Roar Ripper v") + getVersionString();
     juce::SystemClipboard::copyTextToClipboard(juce::String("Betreff: ") + subject + "\n\n" + body);
 
-    juce::String url("mailto:info@roarsound.de");
+    juce::String url("mailto:bugs@roarsound.de");
     url += "?subject=" + mailtoEncodeUtf8(subject);
     url += "&body=" + mailtoEncodeUtf8(body);
     juce::URL(url).launchInDefaultBrowser();
@@ -2216,7 +2216,7 @@ void RoarRipperAudioProcessorEditor::setupInfoTexts()
         coffeeButton.setTooltip("Auch wenn die KI 95 % der Arbeit uebernommen hat, stecken viele Stunden Arbeit in diesem Plug-in. "
             "Vielleicht ist es Dir einen Kaffee oder Big Mac wert, einen Tontechnikerkollegen zu unterstuetzen. "
             "Falls nicht, ist es aber auch in Ordnung. Geniesse in jedem Fall die Arbeit damit. :)");
-        bugButton.setTooltip("Bugreport: Oeffnet ein Fenster mit Kommentarfeld und sendet einen Report an info@roarsound.de.");
+        bugButton.setTooltip("Bugreport: Oeffnet ein Fenster mit Kommentarfeld und sendet einen Report an bugs@roarsound.de.");
         updateButton.setTooltip("Update verfuegbar" + (rsupd::getInfo().tag.isNotEmpty() ? ": " + rsupd::getInfo().tag : juce::String())
             + ". Klick oeffnet die Download-Seite auf GitHub.");
 
@@ -2263,7 +2263,7 @@ void RoarRipperAudioProcessorEditor::setupInfoTexts()
         coffeeButton.setTooltip("Even though AI handled 95 % of the work, many hours of effort went into this plug-in. "
             "Maybe it's worth a coffee or a Big Mac to support a fellow audio engineer. "
             "If not, that's perfectly fine too. Enjoy working with it either way. :)");
-        bugButton.setTooltip("Bug report: opens a comment window and sends a report to info@roarsound.de.");
+        bugButton.setTooltip("Bug report: opens a comment window and sends a report to bugs@roarsound.de.");
         updateButton.setTooltip("Update available" + (rsupd::getInfo().tag.isNotEmpty() ? ": " + rsupd::getInfo().tag : juce::String())
             + ". Click to open the download page on GitHub.");
 

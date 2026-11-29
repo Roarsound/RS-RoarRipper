@@ -184,7 +184,7 @@ Voluntary donations, e.g. via the coffee button inside the plug-in, do not unloc
 
 ### Contact
 
-Mail: [info@roarsound.de](mailto:info@roarsound.de) · Coffee: [https://paypal.me/RoarSound](https://paypal.me/RoarSound)
+Mail: [office@roarsound.de](mailto:info@roarsound.de) · Coffee: [https://paypal.me/RoarSound](https://paypal.me/RoarSound)
 
 ---
 
@@ -195,3 +195,4 @@ Mail: [info@roarsound.de](mailto:info@roarsound.de) · Coffee: [https://paypal.m
 | 1.4.9   | Safari-Retro-GUI, Half-Rack-Standalone, 6+18 Notches, Q 20 dynamisch, Hann-Goertzel, Sensitivity 70 %                                           |
 | 1.5.0   | AGPL-3.0-only, Messung auch im Live-Modus (nur feste Notches aktiv), Modus „Statisch“/„Static“, Schmalband-Gate, Q 18 feste Notches            |
 | 1.5.1   | Update-Hinweis mit Update-Knopf, Schmalband-Gate-Fix, Import ersetzt feste Notches, dynamische Notches während der Messung vollständig aus     |
+| 1.5.2   | eMail Adressen aktuallisiert
